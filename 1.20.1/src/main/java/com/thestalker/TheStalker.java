@@ -5,6 +5,7 @@ import com.thestalker.command.StalkerCommand;
 import com.thestalker.entity.StalkerEntity;
 import com.thestalker.events.StalkerScheduler;
 import com.thestalker.registry.ModEntities;
+import com.thestalker.registry.ModItems;
 import com.thestalker.registry.ModSounds;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.RegisterCommandsEvent;
@@ -30,6 +31,8 @@ public class TheStalker {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
         ModSounds.SOUNDS.register(modEventBus);
         ModEntities.ENTITIES.register(modEventBus);
+        ModItems.register(modEventBus);
+        modEventBus.addListener(ModItems::addCreative);
 
         modEventBus.addListener(this::createAttributes);
 

@@ -14,7 +14,7 @@ NeoForge 21.10. Uses `ResourceLocation` (renamed `Identifier` in 1.21.11) and `R
 
 ```bash
 JAVA_HOME=/path/to/jdk-25 ./gradlew build   # Gradle 9.7.1 (via the wrapper)
-# Output: build/libs/stalker-1.0.0-neoforge-1.21.10.jar
+# Output: build/libs/stalker-1.1.0-neoforge-1.21.10.jar
 ```
 
 The JDK for the game side is provisioned automatically through Gradle toolchains.

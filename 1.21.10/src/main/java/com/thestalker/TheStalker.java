@@ -5,6 +5,7 @@ import com.thestalker.command.StalkerCommand;
 import com.thestalker.entity.StalkerEntity;
 import com.thestalker.events.StalkerScheduler;
 import com.thestalker.registry.ModEntities;
+import com.thestalker.registry.ModItems;
 import com.thestalker.registry.ModSounds;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
@@ -28,6 +29,8 @@ public class TheStalker {
 
         ModSounds.SOUNDS.register(modEventBus);
         ModEntities.ENTITIES.register(modEventBus);
+        ModItems.ITEMS.register(modEventBus);
+        modEventBus.addListener(ModItems::addCreative);
 
         modEventBus.addListener(this::createAttributes);
 

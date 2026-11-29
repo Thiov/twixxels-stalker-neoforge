@@ -14,7 +14,7 @@ Self-contained Forge build of **[Twixxel's Stalker](https://www.curseforge.com/m
 
 ```bash
 JAVA_HOME=/path/to/jdk-21 ./gradlew build   # Gradle 8.14.5 (via the wrapper; run it on JDK 17-21)
-# Output: build/libs/stalker-1.0.0-forge-1.20.1.jar
+# Output: build/libs/stalker-1.1.0-forge-1.20.1.jar
 ```
 
 The JDK for the game side is provisioned automatically through Gradle toolchains.

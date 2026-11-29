@@ -14,7 +14,7 @@ Identical source to 26.3 except `PoseStack.mulPose(Quaternionf)` (26.3 renamed i
 
 ```bash
 JAVA_HOME=/path/to/jdk-25 ./gradlew build   # Gradle 9.7.1 (via the wrapper)
-# Output: build/libs/stalker-1.0.0-neoforge-26.2.jar
+# Output: build/libs/stalker-1.1.0-neoforge-26.2.jar
 ```
 
 The JDK for the game side is provisioned automatically through Gradle toolchains.
